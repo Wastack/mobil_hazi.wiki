@@ -1,0 +1,41 @@
+
+Hálózati kommunikáció: retrofit
+Dagger2: Dependency Injection
+
+-----------            ------------
+|         |            |          |
+| Main    |            | Activity |
+| Activity| -------->  |          |
+|         |            |          |
+|         |            |          |
+|         |            |          |
+-----------            ------------
+
+Lépések:
+- AndroidManifest megnézése
+- build.gradle
+- Applicaiton osztály
+  + Ott van neki egy injektor
+
+Dagger2
+-------
+
+- Modulok, @Provides annotáció kell, ezek adják majd az injektálható objektumokat
+  + @Module annotáció az osztály tetején
+- MainActivity
+  + @Inject, injector.inject()
+  + Van egy Injektor.kt kotlin fájl
+  + Presenterhez attach, detach
+- MainPresenter
+  + attachScreen, detachScreen
+  
+- Artists activity
+  + egy fragment van benne
+- A fragment
+  + Van egy saját presentere, artistsPresenter
+- ArtistsPresenter
+  + SwipeRefreshLayout a frissítésre
+  + refreshArtists függvény: interaktoron keresztül dolgozik, ne hízzon el a presentere
+  + EventBus library: rá lehet tenni eseményt a buszra
+- ArtistsInteractor
+  + token a hálózati kommunikációhoz, aztán pedig API hívás
