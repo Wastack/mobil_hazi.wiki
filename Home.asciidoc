@@ -2,6 +2,9 @@
 Hálózati kommunikáció: retrofit
 Dagger2: Dependency Injection
 
+- Ennél kevesebb lehet, ennél több nem lehet
+- MVP architektúra legyen, Dagger legyen
+
 Lépések:
 - AndroidManifest megnézése
 - build.gradle
