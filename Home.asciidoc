@@ -2,15 +2,6 @@
 Hálózati kommunikáció: retrofit
 Dagger2: Dependency Injection
 
------------            ------------
-|         |            |          |
-| Main    |            | Activity |
-| Activity| -------->  |          |
-|         |            |          |
-|         |            |          |
-|         |            |          |
------------            ------------
-
 Lépések:
 - AndroidManifest megnézése
 - build.gradle
