@@ -33,3 +33,9 @@ Dagger2
   + EventBus library: rá lehet tenni eseményt a buszra
 - ArtistsInteractor
   + token a hálózati kommunikációhoz, aztán pedig API hívás
+
+Lépések
+
+- projekt
+- modell
+- Alap MVP architektúra Daggerrel
